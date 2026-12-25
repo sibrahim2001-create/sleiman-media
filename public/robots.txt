@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://sleiman-systems.de
+Sitemap: https://sleiman-systems.de/sitemap.xml

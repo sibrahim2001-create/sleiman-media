@@ -1,0 +1,64 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "KI-Systeme für KMU und Handwerksbetriebe",
+    "description": "Sleiman Systems entwickelt KI-Systeme speziell für KMU und Handwerksbetriebe: Sie bereiten Anfragen, Angebote, Nachfassen und Dokumentation vor – Fachentscheidungen und Freigaben bleiben im Betrieb.",
+    "serviceType": "KI-System für Handwerksbetriebe",
+    "url": "https://sleiman-systems.de/ki-systeme-kmu",
+    "areaServed": { "@type": "Country", "name": "Deutschland" },
+    "provider": { "@id": "https://sleiman-systems.de/#organization" },
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Handwerksbetriebe und KMU"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Was ist ein KI-System für KMU?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ein KI-System ist ein digitaler Assistent für einen konkreten Büroablauf. Es erfasst und strukturiert Informationen, bereitet den nächsten Schritt vor und legt ihn Ihrem Team zur Freigabe vor – es ersetzt keine Fachkraft."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Warum spezialisiert auf KMU und Handwerk?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Weil die Abläufe in KMU und Handwerksbetrieben – von Anfragen bis Dokumentation – eigene Anforderungen haben. Die Systeme und die Prozessanalyse sind auf diese Praxis ausgerichtet."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Mit welchem System sollte ich starten?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mit dem, das Ihren größten Engpass trifft. Für viele Betriebe ist das das Kommunikationssystem. Die kostenlose Prozessanalyse gibt eine klare, ehrliche Empfehlung."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Start",
+        "item": "https://sleiman-systems.de"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "KI-Systeme für KMU",
+        "item": "https://sleiman-systems.de/ki-systeme-kmu"
+      }
+    ]
+  }
+]

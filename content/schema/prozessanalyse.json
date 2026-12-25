@@ -1,0 +1,72 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Kostenlose Prozessanalyse",
+    "description": "Die kostenlose Prozessanalyse ermittelt in wenigen Minuten den größten Engpass je Bereich, schätzt konservativ das Entlastungspotenzial und empfiehlt höchstens einen primären und ein ergänzendes System – inklusive Pilotprojekt.",
+    "serviceType": "KI-System für Handwerksbetriebe",
+    "url": "https://sleiman-systems.de/prozessanalyse",
+    "areaServed": { "@type": "Country", "name": "Deutschland" },
+    "provider": { "@id": "https://sleiman-systems.de/#organization" },
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Handwerksbetriebe und KMU"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Was kostet die Prozessanalyse?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Die Prozessanalyse ist kostenlos und unverbindlich. Sie dauert etwa 3 bis 5 Minuten."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Muss ich meine Kontaktdaten angeben?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nein. Das Ergebnis wird sofort und vollständig angezeigt. Kontaktdaten fragen wir erst danach ab – und nur, wenn Sie ein Gespräch möchten. Für das PDF ist keine E-Mail nötig."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie wird das Einsparpotenzial berechnet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Aus Ihren Angaben (z. B. Anfragen pro Monat, Zeit pro Vorgang) wird der manuelle Aufwand als Spanne geschätzt und mit konservativen Entlastungsannahmen je Bereich kombiniert. Die Berechnungsgrundlagen sind einsehbar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Was, wenn kein System empfohlen wird?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Dann sagen wir das offen. Wenn sich aus Ihren Angaben kein klarer wirtschaftlicher Nutzen ergibt, erhalten Sie keine Empfehlung, sondern eine ehrliche Einordnung."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Start",
+        "item": "https://sleiman-systems.de"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Prozessanalyse",
+        "item": "https://sleiman-systems.de/prozessanalyse"
+      }
+    ]
+  }
+]

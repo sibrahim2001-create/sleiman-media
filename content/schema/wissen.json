@@ -1,0 +1,132 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Was ist ein KI-System für KMU?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ein KI-System für KMU ist ein digitaler Assistent für einen konkreten, wiederkehrenden Büroablauf. Es erfasst Informationen, strukturiert sie und bereitet den nächsten Schritt vor – die Entscheidung und Freigabe bleiben beim Menschen. Zuständig für genau einen Ablauf (z. B. Anfragen oder Nachfassen), nicht für alles gleichzeitig. Bereitet vor statt zu entscheiden: Vorschläge und Entwürfe, keine automatischen Aktionen. Ersetzt keine Fachkraft, sondern nimmt wiederkehrende Büroarbeit ab. Grundprinzip: KI bereitet vor. Der Mensch gibt frei."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Was macht das Kommunikationssystem?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Das Kommunikationssystem nimmt eingehende Kundenanfragen kanalübergreifend auf und macht daraus einen strukturierten, bearbeitbaren Vorgang. Es erkennt fehlende Angaben und bereitet den nächsten Schritt vor – ohne etwas automatisch zu versenden. Erfasst Anfragen aus E-Mail, Formular und weitergeleiteten Nachrichten. Extrahiert Kunde, Anliegen, Ort und Dringlichkeit. Markiert fehlende Angaben und bereitet bei Bedarf eine Rückfrage vor. Legt einen priorisierten Vorgang zur Freigabe vor."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie funktioniert die Prozessanalyse?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Die kostenlose Prozessanalyse stellt in etwa 3 bis 5 Minuten Fragen zu acht Bereichen Ihres Betriebs, bewertet jeden Bereich mit einem Engpass-Score von 0 bis 100 und leitet daraus eine ehrliche Systemempfehlung samt Pilotprojekt ab. Das Ergebnis erscheint sofort. Fragen zu acht Bereichen: Kommunikation, Aufträge, Dokumentation, Finanzen, Einkauf, Personal und mehr. Engpass-Scoring (0–100) für acht Bereiche. Manueller Aufwand als Zeitspanne, Entlastungspotenzial konservativ geschätzt. Ergebnis sofort sichtbar, Kontaktdaten optional."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Was kostet ein KI-System für KMU?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Die Kosten hängen vom konkreten System und vom Umfang ab und werden individuell besprochen – belastbare Pauschalpreise nennen wir bewusst nicht, um keine falschen Erwartungen zu wecken. Der Einstieg über die kostenlose Prozessanalyse und ein überschaubares Pilotprojekt ist unverbindlich. Prozessanalyse: kostenlos und unverbindlich. Pilotprojekt: bewusst klein gehalten, um den Nutzen zu prüfen. Preis richtet sich nach System, Umfang und Anbindung – individuell. Keine erfundenen Pauschalpreise; die Basis ist Ihr tatsächlicher Bedarf."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie läuft ein Pilotprojekt ab?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ein Pilotprojekt setzt ein einzelnes System am größten Engpass in einem klar abgegrenzten Rahmen ein – typisch über 6 bis 8 Wochen. Ziel, Aufgaben und Erfolgskriterien werden vorab festgelegt, damit der Nutzen überprüfbar ist. Fokus auf ein System und einen Engpass. Typische Dauer: 6 bis 8 Wochen. Klare Erfolgskriterien statt vager Versprechen. Kein vollständiger Systemumbau, keine automatischen Entscheidungen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Was passiert bei fehlenden Angaben?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Fehlende Angaben werden sichtbar markiert – das System erfindet keine Werte. Auf Wunsch bereitet er eine kurze Rückfrage an den Kunden vor, damit der Vorgang sauber vervollständigt werden kann. Keine erfundenen oder angenommenen Werte. Fehlende Felder werden klar gekennzeichnet. Bei Bedarf wird eine Rückfrage vorbereitet. Die Kontrolle über die Nachfrage bleibt bei Ihnen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Ersetzt das System eine Bürokraft?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nein. Ein KI-System ersetzt keine Bürokraft, sondern entlastet sie von wiederkehrender Vorarbeit. Fachliche Einschätzung, Kundenkontakt und alle Freigaben bleiben bei den Mitarbeitenden. Übernimmt wiederkehrende Vorarbeit, keine Entscheidungen. Schafft Zeit für Aufgaben, die Menschen besser können. Kundenkontakt und Fachurteil bleiben beim Team. Jede Ausgabe wird von einem Menschen freigegeben."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Welche Systeme können angebunden werden?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Angebunden werden können gängige Werkzeuge aus dem Betriebsalltag – vom E-Mail-Postfach über Branchensoftware bis zu CRM und Kalender. Ein vollständiger Systemwechsel ist nicht nötig; das System fügt sich in bestehende Abläufe ein. E-Mail-Postfach und Kontaktformular. Gängige Handwerker- und Branchensoftware. CRM- und Angebotssysteme. Kalender – ohne kompletten Systemwechsel."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie funktioniert die menschliche Freigabe?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Das System legt seine Vorbereitung – etwa einen strukturierten Vorgang oder einen Nachricht-Entwurf – dem Team vor. Erst nach Prüfung und ausdrücklicher Freigabe wird etwas versendet oder weiterverarbeitet. Ohne Freigabe passiert nichts. Das System erstellt nur Vorschläge und Entwürfe. Ihr Team prüft, ändert bei Bedarf und gibt frei. Erst nach Freigabe erfolgt Versand oder Weiterverarbeitung. Keine automatischen Entscheidungen ohne Ihr Zutun."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie wird das Einsparpotenzial berechnet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Aus Ihren Angaben – etwa Anfragen pro Monat und Zeit pro Vorgang – wird der manuelle Aufwand als Spanne geschätzt und mit konservativen Entlastungsannahmen je Bereich kombiniert. Das Ergebnis ist ein Schätzwert zur Orientierung, keine Garantie. Grundlage sind ausschließlich Ihre eigenen Angaben. Aufwand und Potenzial werden als Spanne dargestellt. Entlastungsannahmen sind bewusst konservativ. Die Berechnungsgrundlagen sind in der Auswertung einsehbar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Welche Systeme werden aktuell nicht empfohlen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Das hängt vom Betrieb ab: Ein System wird nicht empfohlen, wenn der zugehörige Aufwand zu gering ist oder die nötige Datengrundlage fehlt. Häufig sind das – je nach Situation – das Auftragssystem, das Dokumentationssystem, das Personalsystem oder das Finanzsystem. Nicht empfohlene Systeme werden in der Analyse immer mit Begründung genannt. Auftragssystem: oft erst nach einem erfolgreichen Anfrage-Piloten sinnvoll. Dokumentationssystem: nur bei ausreichend wöchentlichem Doku-Aufwand. Personalsystem: nur bei relevantem Planungsaufwand. Finanzsystem: nur bei ausreichendem Rechnungsvolumen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie werden Datenschutz und Kontrolle behandelt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Datenschutz und Kontrolle stehen an erster Stelle: Es werden nur die Daten verarbeitet, die für den jeweiligen Ablauf nötig sind, und jede relevante Aktion wird durch einen Menschen freigegeben. Der Betrieb behält die Hoheit über seine Daten und Entscheidungen. Datensparsamkeit: nur, was für den Ablauf nötig ist. Menschliche Freigabe vor jeder Ausgabe. Keine automatischen Entscheidungen ohne Kontrolle. Transparenz über Abläufe und Grundlagen."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Start",
+        "item": "https://sleiman-systems.de"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Wissen",
+        "item": "https://sleiman-systems.de/wissen"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "KI-Systeme für KMU und Handwerksbetriebe: die wichtigsten Fragen, klar beantwortet",
+    "inLanguage": "de-DE",
+    "author": { "@type": "Person", "name": "Ibrahim Sleiman" },
+    "publisher": { "@id": "https://sleiman-systems.de/#organization" },
+    "mainEntityOfPage": "https://sleiman-systems.de/wissen",
+    "about": "KI-Systeme für KMU und Handwerksbetriebe"
+  }
+]

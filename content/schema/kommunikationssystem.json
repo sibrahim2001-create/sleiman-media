@@ -1,0 +1,72 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Kommunikationssystem",
+    "description": "Das Kommunikationssystem erfasst Kundenanfragen kanalübergreifend, strukturiert sie zu einem bearbeitbaren Vorgang, erkennt fehlende Angaben und bereitet den nächsten Schritt vor. Freigabe bleibt beim Menschen.",
+    "serviceType": "KI-System für Handwerksbetriebe",
+    "url": "https://sleiman-systems.de/kommunikationssystem",
+    "areaServed": { "@type": "Country", "name": "Deutschland" },
+    "provider": { "@id": "https://sleiman-systems.de/#organization" },
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Handwerksbetriebe und KMU"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Kann ich das Kommunikationssystem ausprobieren?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja. In der Live-Demo sehen Sie, wie aus einer unstrukturierten Anfrage ein bearbeitbarer Vorgang entsteht. In der Demo wird keine Nachricht versendet."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Werden Anfragen automatisch beantwortet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nein. Das Kommunikationssystem bereitet den Vorgang und den nächsten Schritt vor. Die Antwort geht erst nach Prüfung und Freigabe durch Ihr Team raus."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Was passiert bei fehlenden Angaben?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Fehlende Angaben werden sichtbar markiert. Auf Wunsch bereitet das System eine kurze Rückfrage an den Kunden vor – es erfindet keine Werte."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Für welche Betriebe ist das Kommunikationssystem geeignet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Für Handwerksbetriebe und KMU mit regelmäßig vielen, unstrukturierten Anfragen. Ob es der richtige Einstieg ist, zeigt die kostenlose Prozessanalyse."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Start",
+        "item": "https://sleiman-systems.de"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Kommunikationssystem",
+        "item": "https://sleiman-systems.de/kommunikationssystem"
+      }
+    ]
+  }
+]

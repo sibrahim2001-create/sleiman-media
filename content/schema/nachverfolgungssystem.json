@@ -1,0 +1,64 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Nachverfolgungssystem",
+    "description": "Das Nachverfolgungssystem behält offene Angebote im Blick, schlägt zum richtigen Zeitpunkt eine Nachfass-Aktion vor und bereitet die Nachricht vor. Versendet wird erst nach Ihrer Freigabe.",
+    "serviceType": "KI-System für Handwerksbetriebe",
+    "url": "https://sleiman-systems.de/nachverfolgungssystem",
+    "areaServed": { "@type": "Country", "name": "Deutschland" },
+    "provider": { "@id": "https://sleiman-systems.de/#organization" },
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Handwerksbetriebe und KMU"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Verschickt das Nachverfolgungssystem Nachrichten von allein?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nein. Es bereitet Nachfass-Nachrichten vor und schlägt einen Zeitpunkt vor. Versendet wird erst nach Ihrer Freigabe."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Woher weiß das System, wann nachgefasst werden soll?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Auf Basis von Angebotsdatum, Status und Auftragswert schlägt er einen sinnvollen Zeitpunkt vor. Sie behalten die Entscheidung."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Was, wenn ein Kunde bereits reagiert hat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Rückmeldungen werden dokumentiert, sodass kein doppeltes oder unpassendes Nachfassen entsteht."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Start",
+        "item": "https://sleiman-systems.de"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Nachverfolgungssystem",
+        "item": "https://sleiman-systems.de/nachverfolgungssystem"
+      }
+    ]
+  }
+]

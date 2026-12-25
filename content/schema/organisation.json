@@ -1,0 +1,48 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://sleiman-systems.de/#organization",
+    "name": "Sleiman Systems",
+    "url": "https://sleiman-systems.de",
+    "email": "ibrahim@sleiman-systems.de",
+    "telephone": "+49 176 20440657",
+    "logo": "https://sleiman-systems.de/favicon.svg",
+    "image": "https://sleiman-systems.de/og-image.png",
+    "description": "Sleiman Systems entwickelt KI-Systeme für KMU und Handwerksbetriebe. Die Systeme bereiten wiederkehrende Büroabläufe vor – Anfragen, Angebotsvorbereitung, Nachfassen und Dokumentation – während Fachentscheidungen und Freigaben beim Betrieb bleiben.",
+    "founder": { "@type": "Person", "name": "Ibrahim Sleiman" },
+    "areaServed": { "@type": "Country", "name": "Deutschland" },
+    "knowsAbout": [
+      "KI-Systeme für KMU und Handwerksbetriebe",
+      "KMU und Handwerksbetriebe",
+      "Prozessautomatisierung im Handwerk",
+      "Anfragebearbeitung",
+      "Angebotsvorbereitung",
+      "Einsatzplanung"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://sleiman-systems.de/#website",
+    "name": "Sleiman Systems",
+    "url": "https://sleiman-systems.de",
+    "inLanguage": "de-DE",
+    "publisher": { "@id": "https://sleiman-systems.de/#organization" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://sleiman-systems.de/#business",
+    "name": "Sleiman Systems",
+    "url": "https://sleiman-systems.de",
+    "email": "ibrahim@sleiman-systems.de",
+    "telephone": "+49 176 20440657",
+    "image": "https://sleiman-systems.de/og-image.png",
+    "priceRange": "Auf Anfrage",
+    "address": { "@type": "PostalAddress", "addressCountry": "DE" },
+    "areaServed": { "@type": "Country", "name": "Deutschland" },
+    "founder": { "@type": "Person", "name": "Ibrahim Sleiman" },
+    "description": "KI-Systeme für KMU und Handwerksbetriebe – mit kostenloser Prozessanalyse, ehrlicher Systemempfehlung und Pilotprojekt. KI bereitet vor, der Mensch gibt frei."
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Auftragssystem",
+    "description": "Das Auftragssystem bündelt vorhandene Angaben zu einem strukturierten Angebotsentwurf mit Positionen und offenen Punkten. Preisgestaltung und Freigabe bleiben beim Betrieb.",
+    "serviceType": "KI-System für Handwerksbetriebe",
+    "url": "https://sleiman-systems.de/auftragssystem",
+    "areaServed": { "@type": "Country", "name": "Deutschland" },
+    "provider": { "@id": "https://sleiman-systems.de/#organization" },
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Handwerksbetriebe und KMU"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Rechnet das Auftragssystem die Preise aus?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nein. Es bereitet einen Entwurf mit Positionen vor und markiert offene Punkte. Die Kalkulation und Preisgestaltung bleiben vollständig bei Ihrem Betrieb."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wird das Angebot automatisch verschickt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nein. Sie prüfen den Entwurf, ergänzen Preise und geben das Angebot frei. Erst dann wird es versendet."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Ist das Auftragssystem der richtige Einstieg?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Häufig nicht als Erstes. Für viele Betriebe ist das Kommunikationssystem der sinnvollere Start. Die kostenlose Prozessanalyse zeigt ehrlich, ob und wann das Auftragssystem lohnt."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Start",
+        "item": "https://sleiman-systems.de"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Auftragssystem",
+        "item": "https://sleiman-systems.de/auftragssystem"
+      }
+    ]
+  }
+]
